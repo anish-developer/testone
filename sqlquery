@@ -1,0 +1,18 @@
+INSERT INTO category (name) VALUES ('Shoes');
+INSERT INTO brand (name) VALUES ('Nike');
+INSERT INTO review (rating, comment) VALUES (4.5, 'Great product!');
+INSERT INTO product (name, handle, categoryId, brandId, reviewId)
+VALUES ('Running Shoe', 'run-shoe', 1, 1, 1);
+INSERT INTO product_variant (name, price, productId)
+VALUES 
+  ('Size 9 Red', 150, 1),
+  ('Size 10 Blue', 160, 1);
+INSERT INTO product_variant_option (name, value, variantId)
+VALUES 
+  ('Size', '9', 1),
+  ('Color', 'Red', 1);
+
+INSERT INTO product_variant_option (name, value, variantId)
+VALUES 
+  ('Size', '10', 2),
+  ('Color', 'Blue', 2);
